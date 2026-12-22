@@ -19,7 +19,7 @@ Google BigQuery dan Google Looker Studio.
 | kf_product | Data produk dan kategori |
 
 ## Tabel Analisa
-Dibuat dengan menggabungkan (join) 4 tabel di atas.
+Dibuat dengan menggabungkan 4 tabel di atas.
 
 Kolom utama: transaction_id, date, branch_id, branch_name, kota, provinsi,
 rating_cabang, customer_name, product_id, product_name, actual_price,
@@ -47,13 +47,22 @@ rating_transaksi.
 Link: (ISI link Looker Studio kamu)
 
 ## Hasil Utama
-1. (ISI insight 1, contoh: Nett sales tertinggi terjadi pada tahun ...)
-2. (ISI insight 2, contoh: Provinsi dengan profit terbesar adalah ...)
-3. (ISI insight 3, contoh: Cabang dengan rating tinggi tetapi rating transaksi rendah adalah ...)
+1. **Tren pendapatan:** Nett sales [naik/turun] dari Rp [angka tahun 2020] pada 2020
+   menjadi Rp [angka tahun 2023] pada 2023. Tahun tertinggi adalah [tahun] sebesar Rp [angka].
+2. **Wilayah terbaik:** Provinsi [provinsi 1], [provinsi 2], dan [provinsi 3] memiliki
+   total profit terbesar. [Provinsi 1] unggul dengan profit Rp [angka].
+3. **Kualitas layanan:** Cabang [nama cabang 1] dan [nama cabang 2] memiliki rating cabang
+   tinggi ([angka]) tetapi rating transaksi rendah ([angka]), artinya ada selisih antara
+   citra cabang dan pengalaman transaksi.
+4. **Produk:** Kategori [nama kategori] memberi profit terbesar, yaitu Rp [angka].
 
 ## Rekomendasi
-1. (ISI rekomendasi 1)
-2. (ISI rekomendasi 2)
+1. Evaluasi proses layanan transaksi (antrean, ketersediaan stok, kecepatan kasir) di cabang
+   dengan rating cabang tinggi tetapi rating transaksi rendah, seperti [nama cabang].
+2. Perkuat promosi dan ketersediaan stok di provinsi dengan profit rendah, sementara
+   provinsi unggulan seperti [provinsi 1] dipertahankan.
+3. Prioritaskan stok dan promosi pada kategori [nama kategori] yang margin dan profitnya tinggi.
+4. Tinjau kebijakan diskon agar tidak menggerus profit, terutama pada produk dengan margin rendah.
 
 ## Preview Dashboard
 ![Dashboard](screenshots/03_dashboard.png)
